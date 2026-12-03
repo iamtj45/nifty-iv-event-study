@@ -1,5 +1,5 @@
 type,n,up,down,unchanged,pct_up,mean_move,median_move,ci_low,ci_high,sign_test_p,placebo_percentile,verdict
-RBI,23,14,9,0,60.9,0.3696,0.0947,-0.0944,1.0039,0.4049,96.17,indistinguishable from a coin
-BUDGET,5,1,4,0,20.0,-0.6113,-0.3494,-1.3408,0.0322,0.375,6.31,too few events (5) to say anything
+RBI,23,14,9,0,60.9,0.3696,0.0947,-0.0944,1.0039,0.4049,96.37,indistinguishable from a coin
+BUDGET,5,1,4,0,20.0,-0.6113,-0.3494,-1.3408,0.0322,0.375,5.68,too few events (5) to say anything
 ELECTION,1,0,1,0,0.0,-7.9469,-7.9469,,,1.0,,too few events (1) to say anything
-ORDINARY,469,249,220,0,53.1,0.03,0.0463,-0.0538,0.1137,0.196,,the baseline every group is measured against
+ORDINARY,471,249,222,0,52.9,0.0269,0.0459,-0.0538,0.1088,0.2309,,the baseline every group is measured against
