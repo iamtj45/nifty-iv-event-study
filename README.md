@@ -12,12 +12,12 @@ direction, and could you have traded it.
 
 <!-- AUTO:COVERAGE -->
 ```
-999 trading days   1 Dec 2022 – 16 Dec 2026
+1000 trading days   1 Dec 2022 – 17 Dec 2026
 29 events          23 RBI · 5 Budget · 1 election
 2 indices          Nifty 50 and Bank Nifty
 ```
 
-*Figures throughout are as of 16 Dec 2026, the last trading day in the data.
+*Figures throughout are as of 17 Dec 2026, the last trading day in the data.
 They are regenerated from the result files by `update_readme.py`, and CI fails
 if they drift — so this page and the live site cannot disagree.*
 <!-- /AUTO:COVERAGE -->
@@ -42,13 +42,13 @@ On the day itself implied volatility fell **5.62%** on average.
 ### 2. It is not chance
 
 <!-- AUTO:PLACEBO -->
-A placebo test takes 480 ordinary trading days — at least ten days from any
+A placebo test takes 481 ordinary trading days — at least ten days from any
 event — draws 23 of them at random, averages, and repeats 10,000 times.
 
 ```
-RBI        0.04 percentile      none of 10,000 random groups were as extreme
+RBI        0.03 percentile      none of 10,000 random groups were as extreme
 Budget     0.00 percentile
-Election  98.83 percentile      went the other way, as expected
+Election  98.84 percentile      went the other way, as expected
 ```
 
 The 95% confidence range on the RBI crush is **−8.88% to −2.70%** — entirely
@@ -61,9 +61,9 @@ below zero.
 | | up | down | % up | coin-flip p |
 |---|---:|---:|---:|---:|
 | RBI days | 11 | 12 | 47.8% | 1.000 |
-| ordinary days | 265 | 214 | 55.3% | 0.022 |
+| ordinary days | 265 | 215 | 55.2% | 0.025 |
 
-Ordinary days rise 55.3% of the time — the slow upward drift of equities. RBI
+Ordinary days rise 55.2% of the time — the slow upward drift of equities. RBI
 days rise 47.8%. **Knowing a meeting is tomorrow leaves you with less
 directional information than an ordinary Tuesday.** The decision is in the
 price before it is announced.
@@ -80,17 +80,17 @@ before, buy it back at the close on the event day. Profit in index points.
 | RBI | 23 | −3.02 | 56.5% | −181.93 | **0.12** |
 | Budget | 5 | +85.63 | 80.0% | −114.50 | 89.10 |
 | Election | 1 | −722.36 | 0.0% | −722.36 | −716.80 |
-| **ordinary days** | 480 | +1.55 | 62.3% | −429.00 | **4.64** |
+| **ordinary days** | 481 | +1.65 | 62.4% | −429.00 | **4.75** |
 
 "Break-even cost" is profit before any fees — which is also exactly the
 round-trip cost at which the rule stops paying.
 
 **Selling before RBI meetings earned 0.12 points before costs. Selling on a
-random Tuesday earned 4.64.** The event trade is worse than trading at random,
+random Tuesday earned 4.75.** The event trade is worse than trading at random,
 because event days also *move* more, and the extra movement costs the seller
 more than the collapsing volatility pays.
 
-The worst single trade of all 509 was the election result: 4 Jun 2024, −722
+The worst single trade of all 510 was the election result: 4 Jun 2024, −722
 points. The worst ordinary day lost −429 — a deeper hole than any RBI meeting
 produced, on a day when nothing was scheduled at all.
 <!-- /AUTO:BACKTEST -->
@@ -100,14 +100,14 @@ produced, on a day when nothing was scheduled at all.
 <!-- AUTO:VOLDIR -->
 | | correlation | days |
 |---|---:|---:|
-| IV change vs **same-day** return | **−0.4933** | 998 |
-| IV change vs **next-day** return | +0.0320 | 997 |
+| IV change vs **same-day** return | **−0.4932** | 999 |
+| IV change vs **next-day** return | +0.0320 | 998 |
 
 On days volatility rose, the market fell **61%** of the time. On days it fell,
 the market rose **65%** of the time.
 
 But after the largest 10% of volatility spikes, the next day rose 54.0% —
-against a 53.2% baseline. **Volatility measures today's direction accurately
+against a 53.1% baseline. **Volatility measures today's direction accurately
 and forecasts tomorrow's not at all.** Fear rising and prices falling are the
 same event seen two ways, not a cause and its effect.
 <!-- /AUTO:VOLDIR -->
@@ -123,8 +123,8 @@ near-dated strike.
 <!-- AUTO:VIX -->
 ```
 our ATM IV       12.81
-India VIX        13.87
-correlation      0.9157   over 990 overlapping days
+India VIX        13.88
+correlation      0.9158   over 991 overlapping days
 ```
 
 The ~1 point gap is expected and, importantly, **steady**. A broken solver
