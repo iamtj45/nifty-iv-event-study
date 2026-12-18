@@ -1,7 +1,7 @@
 measure,horizon,value,n,note
-correlation of IV change with Nifty return,same day,-0.4927,999,strongly negative: fear rising and the market falling are the same event seen two ways
+correlation of IV change with Nifty return,same day,-0.4929,1000,strongly negative: fear rising and the market falling are the same event seen two ways
 "Nifty market fell, on days IV rose",same day,62.6,468,average return -0.299%
-"Nifty market rose, on days IV fell",same day,66.3,531,average return +0.345%
-correlation of IV change with the NEXT day's return,next day,0.0849,998,about zero: today's fear says nothing about tomorrow
+"Nifty market rose, on days IV fell",same day,66.4,532,average return +0.345%
+correlation of IV change with the NEXT day's return,next day,0.0844,999,about zero: today's fear says nothing about tomorrow
 Nifty market rose the day after the biggest 10% of IV spikes,next day,55.0,100,average return +0.221%
-Nifty market rose the day after any day (baseline),next day,52.8,998,"compare with the row above: the difference is the whole predictive value, and it is small"
+Nifty market rose the day after any day (baseline),next day,52.9,999,"compare with the row above: the difference is the whole predictive value, and it is small"
