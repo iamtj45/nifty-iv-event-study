@@ -12,12 +12,12 @@ direction, and could you have traded it.
 
 <!-- AUTO:COVERAGE -->
 ```
-1007 trading days   1 Dec 2022 – 29 Dec 2026
+1008 trading days   1 Dec 2022 – 30 Dec 2026
 29 events          23 RBI · 5 Budget · 1 election
 2 indices          Nifty 50 and Bank Nifty
 ```
 
-*Figures throughout are as of 29 Dec 2026, the last trading day in the data.
+*Figures throughout are as of 30 Dec 2026, the last trading day in the data.
 They are regenerated from the result files by `update_readme.py`, and CI fails
 if they drift — so this page and the live site cannot disagree.*
 <!-- /AUTO:COVERAGE -->
@@ -42,13 +42,13 @@ On the day itself implied volatility fell **5.62%** on average.
 ### 2. It is not chance
 
 <!-- AUTO:PLACEBO -->
-A placebo test takes 488 ordinary trading days — at least ten days from any
+A placebo test takes 489 ordinary trading days — at least ten days from any
 event — draws 23 of them at random, averages, and repeats 10,000 times.
 
 ```
 RBI        0.01 percentile      none of 10,000 random groups were as extreme
 Budget     0.00 percentile
-Election  99.02 percentile      went the other way, as expected
+Election  98.97 percentile      went the other way, as expected
 ```
 
 The 95% confidence range on the RBI crush is **−8.88% to −2.70%** — entirely
@@ -61,9 +61,9 @@ below zero.
 | | up | down | % up | coin-flip p |
 |---|---:|---:|---:|---:|
 | RBI days | 11 | 12 | 47.8% | 1.000 |
-| ordinary days | 268 | 219 | 55.0% | 0.029 |
+| ordinary days | 268 | 220 | 54.9% | 0.033 |
 
-Ordinary days rise 55.0% of the time — the slow upward drift of equities. RBI
+Ordinary days rise 54.9% of the time — the slow upward drift of equities. RBI
 days rise 47.8%. **Knowing a meeting is tomorrow leaves you with less
 directional information than an ordinary Tuesday.** The decision is in the
 price before it is announced.
@@ -80,7 +80,7 @@ before, buy it back at the close on the event day. Profit in index points.
 | RBI | 23 | −3.02 | 56.5% | −181.93 | **0.12** |
 | Budget | 5 | +85.63 | 80.0% | −114.50 | 89.10 |
 | Election | 1 | −722.36 | 0.0% | −722.36 | −716.80 |
-| **ordinary days** | 488 | +2.05 | 62.7% | −429.00 | **5.14** |
+| **ordinary days** | 489 | +2.04 | 62.6% | −429.00 | **5.14** |
 
 "Break-even cost" is profit before any fees — which is also exactly the
 round-trip cost at which the rule stops paying.
@@ -90,7 +90,7 @@ random Tuesday earned 5.14.** The event trade is worse than trading at random,
 because event days also *move* more, and the extra movement costs the seller
 more than the collapsing volatility pays.
 
-The worst single trade of all 517 was the election result: 4 Jun 2024, −722
+The worst single trade of all 518 was the election result: 4 Jun 2024, −722
 points. The worst ordinary day lost −429 — a deeper hole than any RBI meeting
 produced, on a day when nothing was scheduled at all.
 <!-- /AUTO:BACKTEST -->
@@ -100,8 +100,8 @@ produced, on a day when nothing was scheduled at all.
 <!-- AUTO:VOLDIR -->
 | | correlation | days |
 |---|---:|---:|
-| IV change vs **same-day** return | **−0.4917** | 1006 |
-| IV change vs **next-day** return | +0.0317 | 1005 |
+| IV change vs **same-day** return | **−0.4920** | 1007 |
+| IV change vs **next-day** return | +0.0320 | 1006 |
 
 On days volatility rose, the market fell **61%** of the time. On days it fell,
 the market rose **65%** of the time.
@@ -124,7 +124,7 @@ near-dated strike.
 ```
 our ATM IV       12.80
 India VIX        13.87
-correlation      0.9157   over 998 overlapping days
+correlation      0.9157   over 999 overlapping days
 ```
 
 The ~1 point gap is expected and, importantly, **steady**. A broken solver
