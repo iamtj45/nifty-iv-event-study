@@ -1,4 +1,4 @@
 type,n_events,avg_change_pct,normal_days,normal_mean_change_pct,percentile_vs_normal
-BUDGET,5,-14.7390,490,0.5979,0.0000
-ELECTION,1,33.6962,490,0.5979,98.9600
-RBI,23,-5.6171,490,0.5979,0.0300
+BUDGET,5,-14.7390,491,0.5894,0.0000
+ELECTION,1,33.6962,491,0.5894,98.9500
+RBI,23,-5.6171,491,0.5894,0.0200
